@@ -43,4 +43,5 @@ I would like to prevent the display from going off the screen.
 
 # Joey Jumps
 //put image here
-Joey jumps is a game made in collaboration with PAPASMURF2011, 433363, and izzycox where you play as a kangaroo who jumps over cacti and collects coins and power-ups. You can find the whole project, as well as more info at [Link to Group Project](https://github.com/PAPASMURF2011/Group3)
+
+Joey jumps is a game made in collaboration with PAPASMURF2011, 433363, and izzycox where you play as a kangaroo who jumps over cacti and collects coins and power-ups. You can find the whole project, as well as more info [here](https://github.com/PAPASMURF2011/Group3)
