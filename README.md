@@ -2,7 +2,15 @@
 
 ## Term 1 Projects
 
-#### Calculator 2026
+# Joey Jumps
+![JoeyJumps2026](https://github.com/McCookie504/programmingportfolio/blob/main/images/JoeyJumps.png?raw=true)
+
+## Overview
+Joey jumps is a game made in collaboration with PAPASMURF2011, 433363, and izzycox where you play as a kangaroo who jumps over cacti and collects coins and power-ups. You can find the whole project and more info on our [Group Page.](https://github.com/PAPASMURF2011/Group3)
+
+
+
+# Calculator 2026
 
 ![Calculator2026](https://github.com/McCookie504/programmingportfolio/blob/main/images/calc2026.png?raw=true)
 
@@ -40,9 +48,4 @@ I tested the decimal button by adding 1 plus 0.6. The expected result and the ac
 
 ## Next Step
 I would like to prevent the display from going off the screen.
-
-# Joey Jumps
-Joey jumps is a game made in collaboration with PAPASMURF2011, 433363, and izzycox where you play as a kangaroo who jumps over cacti and collects coins and power-ups. You can find the whole project and more info on our [Group Page.](https://github.com/PAPASMURF2011/Group3)
-
-![JoeyJumps2026](https://github.com/McCookie504/programmingportfolio/blob/main/images/JoeyJumps.png?raw=true)
 
