@@ -2,7 +2,7 @@
 
 ## Term 1 Projects
 
-### Calculator 2026
+# Calculator 2026
 
 ![Calculator2026](https://github.com/McCookie504/programmingportfolio/blob/main/images/calc2026.png?raw=true)
 
