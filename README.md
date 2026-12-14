@@ -42,6 +42,7 @@ I tested the decimal button by adding 1 plus 0.6. The expected result and the ac
 I would like to prevent the display from going off the screen.
 
 # Joey Jumps
+Joey jumps is a game made in collaboration with PAPASMURF2011, 433363, and izzycox where you play as a kangaroo who jumps over cacti and collects coins and power-ups. You can find the whole project and more info on our [Group Page.](https://github.com/PAPASMURF2011/Group3)
+
 ![JoeyJumps2026](https://github.com/McCookie504/programmingportfolio/blob/main/images/JoeyJumps.png?raw=true)
 
-Joey jumps is a game made in collaboration with PAPASMURF2011, 433363, and izzycox where you play as a kangaroo who jumps over cacti and collects coins and power-ups. You can find the whole project, as well as more info on our [Group Page.](https://github.com/PAPASMURF2011/Group3)
